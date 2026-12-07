@@ -2,7 +2,7 @@
 <html lang="pt-BR"><head><meta charset="utf-8">
 <title>Cardápio · DonaLia Bistrô</title>
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="description" content="Cardápio do DonaLia Bistrô: sanduíches naturais gourmet, combos, cheesecake no pote e geladinhos gourmet. Peça pelo site.">
+<meta name="description" content="Cardápio do DonaLia Bistrô: sanduíches naturais gourmet, combos, tortinhas e geladinhos gourmet. Peça pelo site.">
 <meta property="og:title" content="Cardápio · DonaLia Bistrô"><meta property="og:description" content="Sanduíche natural gourmet, geladinho gourmet e cheesecake.">
 <meta property="og:type" content="website"><meta property="og:image" content="https://donalia-bistro.vercel.app/images/og.jpg">
 <link rel="icon" href="../images/icon.png" type="image/png">
@@ -54,7 +54,7 @@ function esc(x){return String(x==null?'':x).replace(/[&<>"]/g,function(c){return
 function R(v){return 'R$ '+(+v).toFixed(2).replace('.',',')}
 function img(u){return u?'../'+String(u).replace(/^\//,''):''}
 function cat(p){return PAIRS.indexOf(p.slug)>-1?'combo':/^sanduiche/.test(p.slug)?'sand':/^cheesecake/.test(p.slug)?'chees':'gel'}
-var CATS=[['sand','Sanduíches','Natural e integral, feitos com carinho'],['combo','Combos','Sanduíche + Coca-Cola por um preço especial'],['chees','Cheesecake no pote','Escolha o sabor'],['gel','Geladinho gourmet','Cremosos e geladinhos, escolha o seu sabor']];
+var CATS=[['sand','Sanduíches','Natural e integral, feitos com carinho'],['combo','Combos','Sanduíche + Coca-Cola por um preço especial'],['chees','Tortinhas','Cheesecake no pote, escolha o sabor'],['gel','Geladinho gourmet','Cremosos e geladinhos, escolha o seu sabor']];
 function item(p){var im=p.image_url?'<img class="im" src="'+esc(img(p.image_url))+'" alt="'+esc(p.name)+'">':'';
 return '<div class="it">'+im+'<div><h3>'+esc(p.name)+'</h3>'+(p.description?'<p>'+esc(p.description)+'</p>':'')+'<span class="pr">'+R(p.price)+'</span></div></div>'}
 function flv(p){var fs=(p.flavors||[]).slice().sort(function(a,b){return a.sort-b.sort});if(!fs.length)return'';

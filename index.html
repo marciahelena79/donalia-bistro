@@ -1,7 +1,7 @@
 <!DOCTYPE html>
 <html lang="pt-BR"><head><meta charset="utf-8">
 <title>DonaLia Bistrô · Sanduíche natural, geladinho e cheesecake</title>
-<meta name="description" content="Sanduíche natural gourmet, geladinho gourmet e cheesecake. Monte seu pedido e envie pelo WhatsApp.">
+<meta name="description" content="Sanduíche natural gourmet, geladinho gourmet e tortinhas. Monte seu pedido e envie pelo WhatsApp.">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta property="og:title" content="DonaLia Bistrô"><meta property="og:description" content="Sanduíche natural gourmet, geladinho gourmet e cheesecake. Peça pelo WhatsApp.">
 <meta property="og:type" content="website"><meta property="og:image" content="images/og.jpg">
@@ -83,7 +83,7 @@ footer{background:var(--g2);color:#F3E9D2;text-align:center;padding:30px 20px;fo
 </style></head><body>
 <header><div class="wrap"><img src="images/logo-small.webp" alt="DonaLia Bistrô"><b>DonaLia Bistrô</b><a href="cardapio/">Cardápio</a><a href="#pedido">Pedido</a></div></header>
 <div class="hero"><img class="c tl" src="images/corner-tl.webp" alt=""><img class="c tr" src="images/corner-tr.webp" alt=""><img class="c bl" src="images/corner-bl.webp" alt=""><img class="c br" src="images/corner-br.webp" alt="">
-<h1 class="lg"><img src="images/logo.webp" alt="DonaLia Bistrô"></h1><h2>Feito com carinho, do jeito que você gosta.</h2><p>Sanduíche natural gourmet, geladinho gourmet e cheesecake. Escolha e receba em casa.</p><a class="btn" href="#pedido">Fazer meu pedido</a></div>
+<h1 class="lg"><img src="images/logo.webp" alt="DonaLia Bistrô"></h1><h2>Feito com carinho, do jeito que você gosta.</h2><p>Sanduíche natural gourmet, geladinho gourmet e tortinhas. Escolha e receba em casa.</p><a class="btn" href="#pedido">Fazer meu pedido</a></div>
 
 
 <section id="pedido" class="dark"><div class="wrap"><h2>Monte seu pedido</h2><p class="sub">Escolha, adicione ao pedido e envie pelo WhatsApp. Você pode combinar vários itens.</p>
@@ -109,10 +109,10 @@ footer{background:var(--g2);color:#F3E9D2;text-align:center;padding:30px 20px;fo
 
 <section><div class="wrap"><h2>Como pedir</h2><div class="steps"><div><b>1</b><h3>Escolha</h3><p>O produto, o sabor e a quantidade.</p></div><div><b>2</b><h3>Envie</h3><p>Toque em enviar e a mensagem já abre pronta no WhatsApp.</p></div><div><b>3</b><h3>Receba</h3><p>Confirmamos o pedido, o valor da entrega e o prazo.</p></div></div></div></section>
 
-<footer><p><b>DonaLia Bistrô</b> · Sanduíche natural gourmet, geladinho gourmet e cheesecake</p><p><a href="https://wa.me/5537991222354" id="wal" target="_blank" rel="noopener">Falar no WhatsApp</a></p></footer>
+<footer><p><b>DonaLia Bistrô</b> · Sanduíche natural gourmet, geladinho gourmet e tortinhas</p><p><a href="https://wa.me/5537991222354" id="wal" target="_blank" rel="noopener">Falar no WhatsApp</a></p></footer>
 <script>
 let WA='5537991222354';
-let MENU={sanduiche:{n:'Sanduíche natural gourmet',d:'Patê de frango, purê de batatas e requeijão. Acompanha batata palha.',fl:[],p:16},'sanduiche-integral':{n:'Sanduíche Natural Integral Gourmet',d:'Versão no pão integral do nosso sanduíche natural gourmet.',fl:[],p:18},'sanduiche-coca':{n:'Sanduíche Natural + Coca-Cola',d:'Sanduíche natural gourmet com uma Coca-Cola 200 ml.',fl:[],p:20},'sanduiche-integral-coca-zero':{n:'Sanduíche Natural Integral + Coca-Cola Zero',d:'Sanduíche natural integral gourmet com uma Coca-Cola Zero 200 ml.',fl:[],p:22},'chup-chup':{n:'Geladinho gourmet',d:'Cremoso e geladinho. Escolha o seu sabor.',fl:['Maracujá','Morango','Ninho com chocolate','Ninho com Oreo'],p:10},'cheesecake':{n:'Cheesecake no pote',d:'Cheesecake cremoso no pote. Escolha o sabor.',fl:['Morango','Prestígio'],p:12}};
+let MENU={sanduiche:{n:'Sanduíche natural gourmet',d:'Patê de frango, purê de batatas e requeijão. Acompanha batata palha.',fl:[],p:16},'sanduiche-integral':{n:'Sanduíche Natural Integral Gourmet',d:'Versão no pão integral do nosso sanduíche natural gourmet.',fl:[],p:18},'sanduiche-coca':{n:'Sanduíche Natural + Coca-Cola',d:'Sanduíche natural gourmet com uma Coca-Cola 200 ml.',fl:[],p:20},'sanduiche-integral-coca-zero':{n:'Sanduíche Natural Integral + Coca-Cola Zero',d:'Sanduíche natural integral gourmet com uma Coca-Cola Zero 200 ml.',fl:[],p:22},'chup-chup':{n:'Geladinho gourmet',d:'Cremoso e geladinho. Escolha o seu sabor.',fl:['Maracujá','Morango','Ninho com chocolate','Ninho com Oreo'],p:10},'cheesecake':{n:'Tortinhas',d:'Cheesecake cremoso no pote. Escolha o sabor.',fl:['Cheesecake de Morango','Prestígio'],p:12}};
 const $=s=>document.querySelector(s),R=v=>v.toLocaleString('pt-BR',{style:'currency',currency:'BRL'}),E=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 let cart=[];let NB=[];let STK={};const left=(k,f)=>{const v=STK[k+'|'+f];return v===undefined?Infinity:Math.max(0,v)};
 function fillB(){const q=x=>String(x).replace(/"/g,'&quot;');$('#bl').innerHTML=NB.map(n=>`<option value="${q(n.name)}">`).join('')+`<option value="${OUT}">`;togB()}
@@ -124,7 +124,7 @@ const PAL=['#FBE7A8','#F7C9CF','#E9D3B5','#D9C9E8','#CFE3C4','#F6D7B8'];let TL=[
 const key=(k,f)=>k+'|'+f,qty=(k,f)=>{const c=cart.find(x=>x.k==k&&x.fl==f);return c?c.q:0};
 function build(){TL=[];Object.entries(MENU).forEach(([k,m])=>{if(m.fl.length)m.fl.forEach(f=>TL.push({k,f,t:f,s:m.n,d:'',p:(m.fpr&&m.fpr[f]!=null)?m.fpr[f]:m.p,img:(m.fi&&m.fi[f])||m.img||'',n:m.n}));else TL.push({k,f:'',t:m.n,s:'',d:m.d,p:m.p,img:m.img||'',n:m.n})});
 fillB();tiles()}
-const PAIRS=['sanduiche-coca','sanduiche-integral-coca-zero'],CATS=[['sand','Sanduíches','Natural e integral, feitos com carinho'],['combo','Combos','Sanduíche + refrigerante por um preço especial'],['chees','Cheesecake','No pote, escolha o sabor'],['gel','Geladinhos','Cremosos e geladinhos, escolha o seu sabor'],['mais','Mais opções','']];
+const PAIRS=['sanduiche-coca','sanduiche-integral-coca-zero'],CATS=[['sand','Sanduíches','Natural e integral, feitos com carinho'],['combo','Combos','Sanduíche + refrigerante por um preço especial'],['chees','Tortinhas','Cheesecake no pote, escolha o sabor'],['gel','Geladinhos','Cremosos e geladinhos, escolha o seu sabor'],['mais','Mais opções','']];
 function catOf(k){const m=MENU[k]||{n:''};return(/coca/.test(k)||/ \+ /.test(m.n))?'combo':k=='chup-chup'?'gel':k=='cheesecake'?'chees':/^sanduiche/.test(k)?'sand':'mais'}
 function tileHTML(t,x){const q=qty(t.k,t.f),pair=PAIRS.includes(t.k);return `<div class="tile ${q?'on':''} ${pair?'cmb':''}"><div class="ph" ${t.img||pair?'':`style="--bg:${PAL[x%PAL.length]}"`}>${t.img?`<img class="f" src="${E(t.img)}" alt="${E(t.t)}">`:`<img class="l" src="images/logo-small.webp" alt=""><em>foto em breve</em>`}</div><div class="bd"><h3>${E(t.t)}</h3><small>${E(t.s||t.d)}</small><div class="pr">${R(t.p)}</div><div class="ct">${left(t.k,t.f)<=0?`<b style="color:#B3261E">Esgotado</b>`:(left(t.k,t.f)<=3?`<small style="display:block;color:#B26A00">Restam ${left(t.k,t.f)}</small>`:'')}${left(t.k,t.f)<=0?'':q?`<div class="step"><button type="button" data-a="-" data-i="${x}" aria-label="Diminuir">−</button><b>${q}</b><button type="button" data-a="+" data-i="${x}" aria-label="Aumentar" ${q>=left(t.k,t.f)?'disabled':''}>+</button></div>`:`<button class="btn s" type="button" data-a="+" data-i="${x}">Adicionar</button>`}</div></div></div>`}
 function tiles(){const g={};TL.forEach((t,x)=>{(g[catOf(t.k)]=g[catOf(t.k)]||[]).push([t,x])});
